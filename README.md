@@ -143,7 +143,6 @@ Use directories to find leads, then check the original profile, announcement, or
 
 - [godot-vrm](https://github.com/V-Sekai/godot-vrm) — V-Sekai's Godot addon for importing VRM 0.0/1.0 avatars, exporting VRM 1.0, and MToon rendering in custom avatar applications. The [Asset Library build](https://godotengine.org/asset-library/asset/2031) targets Godot 4.1 or newer. Code uses MIT; sample models have separate licenses. Check the documented feature limitations; VRM Animation (.vrma) is not implemented. **Repository: EN / JA, with some untranslated sections.**
 - [uOSC](https://github.com/hecomi/uOSC) — hecomi's MIT-licensed OSC client/server library for Unity. Build avatar-motion integrations using the [official VMC Protocol samples](https://protocol.vmc.info/Sample), which use uOSC to exchange VRM bone and expression data. This is a transport library, not a standalone tracking app or a complete VMC implementation; match the sample's Unity/UniVRM dependencies. **Repository: EN; linked samples: EN / JA.**
-
 - [emote-specs](https://github.com/ImageBranch/emote-specs) — Check emote and badge files against the upload rules of Twitch, Kick, YouTube, Discord, 7TV, BetterTTV and FrankerFaceZ before you upload them, and fit animated GIFs under each platform's file limit. MIT-licensed JavaScript; each rule links to the platform page it was checked against. **Repository: EN. Maintainer affiliation: maintained by ImageBranch, which also runs a free emote resizer.**
 
 ## Selection and contributions
