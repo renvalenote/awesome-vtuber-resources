@@ -39,6 +39,7 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 - [Unity Asset Exporter](https://extractunitypackage.com/unitypackage-to-vrm) — Unityをインストールせず、.unitypackage内の人型アバターをVRM 1.0に変換する独立したブラウザツール。作者の説明ではパッケージを端末内で処理し、単一ファイルのダウンロードは無料です。無料の一括ZIP書き出しには回数制限があり、有料Proで解除できます。出力はMToonではなくPBRマテリアルを使用し、VRChatの物理設定は変換されません。モデルの変換・利用許諾を確認し、使用先のアプリで結果をテストしてください。**サイト・ガイド：英語。**
 
 - [Riggle](https://riggle3d.com/ja/) — 人型の.glb・.fbx・.vrmモデル（リグの有無は問わない）やPNG/JPGのキャラクター画像から、リップシンク・まばたき・表情を備えたVRM 1.0アバターを作るブラウザサービス。ダウンロード前に表情のプレビューを確認できます。無料プランでは、既存の3Dモデルから変換したVRMを月1体ダウンロードできます。[画像からの3Dモデル生成](https://riggle3d.com/en/guides/ai-image-to-vrm-avatar/)には有料トークンが必要で、VRMのダウンロードにも別途トークンを消費します。有料のREST APIもあります。出力はVRM 1.0のみのため、使用するトラッキングアプリが対応しているか確認してください（VSeeFaceはVRM 0.xを読み込みます）。変換前にアップロードと改変の許諾を確認してください。Riggleでは[アップロードされたモデルや画像を保存します](https://app.riggle3d.com/legal/privacy/)。**サイト・ガイド：英語・日本語・韓国語。**
+- [Almighty VRM & MMD Browser Tools](https://almighty.you/fbx-to-vrm): リグ済みFBX・GLB・Mixamo・MikuMikuDance（PMX/PMD）モデルをVRM 0.x（VSeeFace向け）およびVRM 1.0アバターへ変換できる無料ブラウザツール（[PMX to VRM](https://almighty.you/pmx-to-vrm)、[GLB to VRM](https://almighty.you/glb-to-vrm)）。Mixamo FBX・BVH・MMD VMDモーションのVRM Animation（.vrma）変換（[Mixamo to VRMA](https://almighty.you/mixamo-to-vrma)、[VMD to VRMA](https://almighty.you/vmd-to-vrma)）にも対応します。アカウント登録やサーバーへのアップロード不要でブラウザ内で完結します（最大150 MB）。出力はMToonではなくglTF/PBRマテリアルを使用し、揺れもの物理は変換されません。変換前にモデルの利用規約を確認してください。**サイト：英語。**
 
 ## トラッキングと配信
 
