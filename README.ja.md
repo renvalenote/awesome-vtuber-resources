@@ -143,7 +143,6 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 
 - [godot-vrm](https://github.com/V-Sekai/godot-vrm) — VRM 0.0・1.0アバターの読み込み、VRM 1.0の書き出し、MToon描画に対応する、独自アバターアプリ開発向けのV-Sekai製Godotアドオン。[Asset Library版](https://godotengine.org/asset-library/asset/2031)はGodot 4.1以降向けです。コードはMITライセンスですが、サンプルモデルには別のライセンスが適用されます。記載された機能上の制限を確認してください。VRM Animation（.vrma）は未実装です。**リポジトリ：英語・日本語。一部未翻訳。**
 - [uOSC](https://github.com/hecomi/uOSC) — hecomiによる、MITライセンスのUnity向けOSCクライアント・サーバーライブラリ。[VMC Protocol公式サンプル](https://protocol.vmc.info/Sample)では、uOSCを使ってVRMのボーンや表情データを送受信しています。単体のトラッキングアプリやVMCの完全な実装ではなく、通信ライブラリです。サンプルが指定するUnity・UniVRMの依存関係を確認してください。**リポジトリ：英語。リンク先サンプル：英語・日本語。**
-
 - [emote-specs](https://github.com/ImageBranch/emote-specs) — Twitch、Kick、YouTube、Discord、7TV、BetterTTV、FrankerFaceZのエモートやバッジの画像が各サービスのアップロード条件を満たしているか確認し、アニメーションGIFを容量制限内に収めるためのMITライセンスのJavaScriptライブラリ。各条件に確認元の公式ページへのリンクがあります。**リポジトリ：英語。関係の開示：無料のエモートリサイズツールを運営するImageBranchが管理しています。**
 
 ## 掲載方針と追加・修正の提案
