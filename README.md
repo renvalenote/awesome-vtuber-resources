@@ -86,6 +86,7 @@ Match your model format and tracking hardware to the application's requirements 
 - [Shoost](https://www.patreon.com/MuRo_CG/posts/introducing-62585593) — MuRo's Windows compositing tool for adding glow, rim lighting, and background-matched colors to avatar footage. Spout input/output connects apps such as VSeeFace to OBS; OBS needs the Spout plugin. The beta is distributed to paid supporters. The creator permits monetized videos and streams; check imported model, image, and music permissions separately. **Feature guide: EN; [Japanese guide](https://muro.fanbox.cc/posts/3419623): JA.**
 
 - [Wheel of Item](https://wheelofitem.com/vtube-studio-wheel.html) — Add a spin wheel to OBS as a Browser Source. With VTube Studio connected, each result can trigger a different hotkey for an expression, pose, or prop. The basic web wheel is free; per-result VTube Studio hotkeys require Pro. **Setup guide: EN / JA.**
+- [V Motion Maker](https://booth.pm/en/items/9294262) — Paid motion editor that runs locally in Chrome or Edge on Windows. Customize presets or build motions on a timeline, check which parameters your Live2D model supports, and export `.motion3.json` for VTube Studio hotkeys. The seller permits use on your own model in monetized streams and videos, but prohibits distributing standalone motion exports. **Listing and bundled guides: EN / JA.**
 
 ## Learning resources
 
