@@ -86,6 +86,7 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 - [Shoost](https://muro.fanbox.cc/posts/3419623) — アバター映像にグロー、リムライト、背景に合わせた色補正を加える、MuRoによるWindows向け合成ツール。Spout入出力でVSeeFaceなどとOBSを接続でき、OBS側にはSpoutプラグインが必要です。ベータ版は有料支援者向けに配布されています。作者は収益化動画・配信での利用を認めていますが、読み込むモデル・画像・楽曲の許諾は別途確認してください。**機能紹介：日本語。[英語ガイド](https://www.patreon.com/MuRo_CG/posts/introducing-62585593)あり。**
 
 - [Wheel of Item](https://wheelofitem.com/ja/vtube-studio-wheel.html) — OBSのブラウザソースにルーレットを表示し、VTube Studioと連携して、止まった結果ごとに表情・ポーズ・小物などのホットキーを発動できます。基本のウェブルーレットは無料で、結果別のVTube Studioホットキー連携にはProが必要です。**設定ガイド：英語・日本語。**
+- [Vモーションメーカー](https://booth.pm/ja/items/9294262) — Windows の Chrome／Edge でローカル動作する有料のモーション編集ツール。プリセット調整やタイムライン編集ができ、Live2D モデルで使えるパラメータを確認して、VTube Studio のホットキー用に `.motion3.json` を書き出せます。販売元は自分のモデルでの収益化配信・動画への利用を認めていますが、書き出したモーション単体の配布は禁止しています。**商品ページ・同梱ガイド：英語・日本語。**
 
 ## 学習リソース
 
