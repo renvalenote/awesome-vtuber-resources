@@ -143,6 +143,7 @@ Use directories to find leads, then check the original profile, announcement, or
 
 - [godot-vrm](https://github.com/V-Sekai/godot-vrm) — V-Sekai's Godot addon for importing VRM 0.0/1.0 avatars, exporting VRM 1.0, and MToon rendering in custom avatar applications. The [Asset Library build](https://godotengine.org/asset-library/asset/2031) targets Godot 4.1 or newer. Code uses MIT; sample models have separate licenses. Check the documented feature limitations; VRM Animation (.vrma) is not implemented. **Repository: EN / JA, with some untranslated sections.**
 - [uOSC](https://github.com/hecomi/uOSC) — hecomi's MIT-licensed OSC client/server library for Unity. Build avatar-motion integrations using the [official VMC Protocol samples](https://protocol.vmc.info/Sample), which use uOSC to exchange VRM bone and expression data. This is a transport library, not a standalone tracking app or a complete VMC implementation; match the sample's Unity/UniVRM dependencies. **Repository: EN; linked samples: EN / JA.**
+- [Digital Human Live Games](https://github.com/sikongrufeng/digital-human-live-games) — Python 3.10+ toolkit that turns Chinese chat commands from a JSON Lines feed into text cards for an OBS text source. Includes an offline replay. Live chat collection requires a separate adapter. **Documentation: EN / ZH.**
 
 ## Selection and contributions
 
