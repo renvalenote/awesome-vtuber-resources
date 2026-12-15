@@ -143,6 +143,7 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 
 - [godot-vrm](https://github.com/V-Sekai/godot-vrm) — VRM 0.0・1.0アバターの読み込み、VRM 1.0の書き出し、MToon描画に対応する、独自アバターアプリ開発向けのV-Sekai製Godotアドオン。[Asset Library版](https://godotengine.org/asset-library/asset/2031)はGodot 4.1以降向けです。コードはMITライセンスですが、サンプルモデルには別のライセンスが適用されます。記載された機能上の制限を確認してください。VRM Animation（.vrma）は未実装です。**リポジトリ：英語・日本語。一部未翻訳。**
 - [uOSC](https://github.com/hecomi/uOSC) — hecomiによる、MITライセンスのUnity向けOSCクライアント・サーバーライブラリ。[VMC Protocol公式サンプル](https://protocol.vmc.info/Sample)では、uOSCを使ってVRMのボーンや表情データを送受信しています。単体のトラッキングアプリやVMCの完全な実装ではなく、通信ライブラリです。サンプルが指定するUnity・UniVRMの依存関係を確認してください。**リポジトリ：英語。リンク先サンプル：英語・日本語。**
+- [Digital Human Live Games](https://github.com/sikongrufeng/digital-human-live-games) — JSON Lines 形式で受け取った中国語のチャットコマンドを OBS のテキストソース用の字幕ファイルに変換する Python 3.10 以上向けのツール。オフライン再生例を同梱。配信中のコメントの取得には別途アダプターが必要です。**ドキュメント：英語 / 中国語。**
 
 ## 掲載方針と追加・修正の提案
 
