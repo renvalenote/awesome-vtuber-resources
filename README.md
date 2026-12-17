@@ -40,6 +40,8 @@ Language notes describe the linked website or documentation, not a guarantee of 
 
 - [Riggle](https://riggle3d.com/) — Browser service that turns a humanoid .glb, .fbx or .vrm model (rigged or not) or a PNG/JPG character picture into a VRM 1.0 avatar with lip-sync visemes, blinking and emotion expressions. You can watch a preview of the expressions before downloading. The free plan covers one finished VRM download per month from an existing 3D model. [Generating a 3D model from an image](https://riggle3d.com/en/guides/ai-image-to-vrm-avatar/) requires paid tokens, and the VRM download is charged separately. A paid REST API is available. Output is VRM 1.0 only, so check that your tracking app supports it (VSeeFace reads VRM 0.x). Check your upload and modification permissions before converting; Riggle [stores uploaded models and images](https://app.riggle3d.com/legal/privacy/). **Website and guides: EN / JA / KO.**
 
+- [Doodraw PNGtuber Maker](https://doodraw.com/pngtuber-maker/) — Free browser tool for making a simple PNGTuber avatar. Draw, type, or drop a PNG, JPG, or WebP picture for the idle (mouth closed), talking (mouth open), and optional blink states; the lines get a looping hand-drawn wiggle. Preview the mouth with a hold-to-talk button or your microphone, then download transparent APNG or GIF files for veadotube mini, or a sprite sheet for PNGTuber Plus. No account or watermark; images stay on your device. Made by the team behind the Doodraw drawing app, which is a separate product with paid features. **Website: EN.**
+
 ## Tracking and streaming
 
 Match your model format and tracking hardware to the application's requirements before building your setup.
