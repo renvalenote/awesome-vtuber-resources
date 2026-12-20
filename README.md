@@ -87,6 +87,7 @@ Match your model format and tracking hardware to the application's requirements 
 
 - [Wheel of Item](https://wheelofitem.com/vtube-studio-wheel.html) — Add a spin wheel to OBS as a Browser Source. With VTube Studio connected, each result can trigger a different hotkey for an expression, pose, or prop. The basic web wheel is free; per-result VTube Studio hotkeys require Pro. **Setup guide: EN / JA.**
 - [V Motion Maker](https://booth.pm/en/items/9294262) — Paid motion editor that runs locally in Chrome or Edge on Windows. Customize presets or build motions on a timeline, check which parameters your Live2D model supports, and export `.motion3.json` for VTube Studio hotkeys. The seller permits use on your own model in monetized streams and videos, but prohibits distributing standalone motion exports. **Listing and bundled guides: EN / JA.**
+- [GifSizer](https://gifsizer.com/twitch-emote-resizer) — Free browser-based animated emote, badge, and banner resizer/compressor for Twitch, Discord, Kick, BTTV, and YouTube. Compresses GIFs locally via Gifsicle WebAssembly to hit exact platform caps (such as 256 KB Discord emoji and 1 MB Twitch emotes) with no uploads, watermarks, or sign-up. **Website: EN.**
 
 ## Learning resources
 
