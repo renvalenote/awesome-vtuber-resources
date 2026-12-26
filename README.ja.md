@@ -95,6 +95,7 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 - [OBS Studio Quick Start Guide](https://obsproject.com/kb/quick-start-guide) — 自動構成、シーンへのソース追加、音声設定、本番配信前のテスト録画まで、初回配信の準備を学べる公式ガイド。**ガイド：英語。**
 
 - [VRoid Studio 公式チュートリアル・ヘルプ](https://vroid.pixiv.help/hc/ja/categories/900000339606) — ピクシブによるVRoid Studio正式版の入門ガイドと、キャラクター作成、髪型のカスタマイズ、衣装テクスチャの読み込み、VRM出力を解説する画像付きガイド。出力前に、利用先アプリが対応するVRMのバージョンを確認してください。**ガイド：英語・日本語。**
+- [VRoid StudioからVMEF AIへ](https://vmefai.xyz/guides/create-a-vtuber-avatar-in-vroid-studio) — VRMアバターを書き出し、母音の表情を確認してから、VMEF AIでリップシンクを試す手順を紹介します。**記事は英語です。**
 
 - [OBS コンプレッサー・ダッキングガイド](https://obsproject.com/kb/compressor-filter) — OBS内蔵コンプレッサーでマイクの大きな音を抑え、話している間はゲーム音やBGMを下げる方法を学べる公式ガイド。各設定項目とサイドチェインによるダッキングの初期設定例を解説しています。自身の音声環境に合わせて調整してください。**ガイド：英語。**
 
