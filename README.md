@@ -95,6 +95,7 @@ Match your model format and tracking hardware to the application's requirements 
 - [OBS Studio Quick Start Guide](https://obsproject.com/kb/quick-start-guide) — Follow the official first-stream workflow: automatic configuration, scene sources, audio setup, and a test recording before going live. **Guide: EN.**
 
 - [VRoid Studio Official Tutorials & Help](https://vroid.pixiv.help/hc/en-us/categories/900000339606) — Pixiv's beginner walkthrough and illustrated guides for the stable version of VRoid Studio: create characters, customize hair, import outfit textures, and export VRM models. Check the destination app's VRM-version support before exporting. **Guides: EN / JA.**
+- [VRoid Studio to VMEF AI](https://vmefai.xyz/guides/create-a-vtuber-avatar-in-vroid-studio) — Export a VRM avatar, check its vowel expressions and test lip sync in VMEF AI. **Guide: EN.**
 
 - [OBS Compressor and Ducking Guide](https://obsproject.com/kb/compressor-filter) — Learn to reduce loud microphone peaks and lower game or background-music volume while speaking, using OBS's built-in compressor. The official guide explains the controls and provides starting settings for sidechain ducking; tune them for your own audio. **Guide: EN.**
 
