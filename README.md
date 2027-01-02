@@ -43,6 +43,8 @@ Language notes describe the linked website or documentation, not a guarantee of 
 
 - [Doodraw PNGtuber Maker](https://doodraw.com/pngtuber-maker/) — Free browser tool for making a simple PNGTuber avatar. Draw, type, or drop a PNG, JPG, or WebP picture for the idle (mouth closed), talking (mouth open), and optional blink states; the lines get a looping hand-drawn wiggle. Preview the mouth with a hold-to-talk button or your microphone, then download transparent APNG or GIF files for veadotube mini, or a sprite sheet for PNGTuber Plus. No account or watermark; images stay on your device. Made by the team behind the Doodraw drawing app, which is a separate product with paid features. **Website: EN.**
 
+- [Almighty](https://almighty.you/fbx-to-vrm) — Browser-based conversion tools for FBX, [GLB](https://almighty.you/glb-to-vrm), and [PMX/PMD](https://almighty.you/pmx-to-vrm) avatars into VRM 0.x or 1.0, plus [VMD motion to VRM Animation](https://almighty.you/vmd-to-vrma). The creator documents local conversion; the model converters list two free downloads per day, or four with a free account. Original shaders and physics are not carried over; optional paid spring-bone generation is separate. Check conversion rights and target-app compatibility. **Website: EN / JA and other languages.**
+
 ## Tracking and streaming
 
 Match your model format and tracking hardware to the application's requirements before building your setup.
