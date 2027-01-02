@@ -45,6 +45,8 @@ Language notes describe the linked website or documentation, not a guarantee of 
 
 - [Almighty](https://almighty.you/fbx-to-vrm) — Browser-based conversion tools for FBX, [GLB](https://almighty.you/glb-to-vrm), and [PMX/PMD](https://almighty.you/pmx-to-vrm) avatars into VRM 0.x or 1.0, plus [VMD motion to VRM Animation](https://almighty.you/vmd-to-vrma). The creator documents local conversion; the model converters list two free downloads per day, or four with a free account. Original shaders and physics are not carried over; optional paid spring-bone generation is separate. Check conversion rights and target-app compatibility. **Website: EN / JA and other languages.**
 
+- [Unmerge](https://unmerge.app/character-to-layers) — AI-assisted separation of a flat character illustration into transparent raster layers for Live2D or Spine, exported as a layered PSD or PNG ZIP. Hidden parts are generated rather than recovered; verify edges, layer order and details before rigging. Samples and basic browser utilities are free; splitting your own art requires an account and credits. Uploaded projects are stored until deleted, and images are sent to third-party AI providers under the [privacy policy](https://unmerge.app/privacy). Use only artwork you have permission to upload and modify. **Website and guides: EN / JA / ES / AR.**
+
 ## Tracking and streaming
 
 Match your model format and tracking hardware to the application's requirements before building your setup.
