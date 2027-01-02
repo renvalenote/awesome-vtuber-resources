@@ -29,7 +29,7 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 - [Live2D Cubism](https://www.live2d.com/) — イラストをもとに2Dモデルを制作し、動きを付けるためのソフトウェア。イラストレーターやLive2Dモデラーの制作の入口に。**サイト：英語・日本語。**
 - [VRoid Studio](https://vroid.com/studio) — 人型の3Dキャラクターを制作し、対応アプリで使えるVRMモデルとして書き出せるツール。**サイト：英語・日本語。**
 - [Inochi Creator](https://github.com/Inochi2D/inochi-creator) — レイヤー分けした2Dイラストに動きを付け、VTuber活動などのリアルタイム用途に使うInochi2D形式のモデルを制作するエディター。ソースコードは[BSD-2-Clauseライセンス](https://github.com/Inochi2D/inochi-creator/blob/v0_8/LICENSE)で公開されていますが、ブランド素材には別の制限があることがリポジトリに明記されています。**リポジトリ：英語。**
-- [Ayatsuri2D](https://ayatsuri-2d.org/) — 公式サイトでコミュニティによる引き継ぎと旧メンテナーの離脱が告知されている2Dリギングプロジェクト。2026年11月6日現在、サイトには再開予定の案内が表示され、従来の書き出しガイドとライセンスの参照先は利用できません。導入前にドキュメントの復旧と最新のライセンス・互換性情報を確認してください。**サイト：英語。**
+- [Ayatsuri2D](https://ayatsuri-2d.org/) — Windows・macOS・Linux向けの無料の独立系2Dリギングエディター。レイヤー分けしたイラストを読み込み、デフォーマやウェイト付きボーンでメッシュに動きを付け、Cubism形式のモデルやプロジェクトを書き出せます。[書き出しガイド](https://ayatsuri-2d.org/docs/export/)では.moc3・.cmo3の出力に対応すると説明されています。Cubism Editorでのプロジェクト互換性は要確認です。[ライセンス](https://github.com/Ayatsuri2D/ayatsuri_2d/blob/v0.6.6/LICENSING.md)：エディターはGPL-3.0、ランタイム・形式・読み込み用クレートはMIT、C ABIはApache-2.0。第三者のイラストには別の権利が適用されます。**サイト・リポジトリ：英語。**
 - [Krita](https://krita.org/ja/features/) — 2Dモデル制作向けにパーツを分けたレイヤー付き原画を作成し、PSDファイルを書き出すための描画ツール。[PSD形式の制限](https://docs.krita.org/en/general_concepts/file_formats/file_psd.html)を確認し、使用するモデリングツールで読み込みをテストしてください。KritaはLive2Dの[読み込み確認済み描画アプリ](https://docs.live2d.com/en/cubism-editor-manual/precautions-for-psd-data/)には含まれていません。**サイト：英語・日本語。リンク先の互換性資料：英語。**
 - [Blender](https://github.com/blender/blender) — 独自アバターのモデリング、リギング、アニメーションに使える、無料・オープンソースの3D制作ソフトウェア。VRMの読み込み・書き出しには、別項目のVRM Add-on for Blenderを使い、Blenderのバージョンに合った導入手順を確認してください。Blender全体はGNU GPL v3で、個別ファイルには互換性のある別ライセンスが適用される場合があります。**公式リポジトリ：英語。**
 - [VRM Add-on for Blender](https://github.com/saturday06/VRM-Addon-for-Blender) — BlenderでVRMアバターを読み込み・編集・書き出しし、HumanoidやMToonの設定を行えるアドオン。使用するBlenderのバージョンに合った導入手順を参照してください。**リポジトリ：英語・日本語。**
@@ -88,6 +88,7 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 
 - [Wheel of Item](https://wheelofitem.com/ja/vtube-studio-wheel.html) — OBSのブラウザソースにルーレットを表示し、VTube Studioと連携して、止まった結果ごとに表情・ポーズ・小物などのホットキーを発動できます。基本のウェブルーレットは無料で、結果別のVTube Studioホットキー連携にはProが必要です。**設定ガイド：英語・日本語。**
 - [Vモーションメーカー](https://booth.pm/ja/items/9294262) — Windows の Chrome／Edge でローカル動作する有料のモーション編集ツール。プリセット調整やタイムライン編集ができ、Live2D モデルで使えるパラメータを確認して、VTube Studio のホットキー用に `.motion3.json` を書き出せます。販売元は自分のモデルでの収益化配信・動画への利用を認めていますが、書き出したモーション単体の配布は禁止しています。**商品ページ・同梱ガイド：英語・日本語。**
+- [Stream Week Atlas](https://etorchard-csv.activecherry16.chatgpt.site/stream-week/) — 視聴者の都市に合わせた現地の日付・開始時刻で週間配信予定表を作成できます。無料ブラウザ版では、週14枠までを複数ページに分け、1都市ずつ透かしなしの1080×1350縦長PNGを書き出せます。完成した予定表は収益化したチャンネルにも使用可能ですが、使用する画像・文章の権利を確認してください。配信タイトルは自動翻訳されません。**画面：英語・日本語・繁体字中国語。**
 
 ## 学習リソース
 
