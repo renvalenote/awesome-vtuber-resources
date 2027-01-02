@@ -29,7 +29,7 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 - [Live2D Cubism](https://www.live2d.com/) — イラストをもとに2Dモデルを制作し、動きを付けるためのソフトウェア。イラストレーターやLive2Dモデラーの制作の入口に。**サイト：英語・日本語。**
 - [VRoid Studio](https://vroid.com/studio) — 人型の3Dキャラクターを制作し、対応アプリで使えるVRMモデルとして書き出せるツール。**サイト：英語・日本語。**
 - [Inochi Creator](https://github.com/Inochi2D/inochi-creator) — レイヤー分けした2Dイラストに動きを付け、VTuber活動などのリアルタイム用途に使うInochi2D形式のモデルを制作するエディター。ソースコードは[BSD-2-Clauseライセンス](https://github.com/Inochi2D/inochi-creator/blob/v0_8/LICENSE)で公開されていますが、ブランド素材には別の制限があることがリポジトリに明記されています。**リポジトリ：英語。**
-- [Ayatsuri2D](https://ayatsuri-2d.org/) — 公式サイトでコミュニティによる引き継ぎと旧メンテナーの離脱が告知されている2Dリギングプロジェクト。2026年11月6日現在、サイトには再開予定の案内が表示され、従来の書き出しガイドとライセンスの参照先は利用できません。導入前にドキュメントの復旧と最新のライセンス・互換性情報を確認してください。**サイト：英語。**
+- [Ayatsuri2D](https://ayatsuri-2d.org/) — Windows・macOS・Linux向けの無料の独立系2Dリギングエディター。レイヤー分けしたイラストを読み込み、デフォーマやウェイト付きボーンでメッシュに動きを付け、Cubism形式のモデルやプロジェクトを書き出せます。[書き出しガイド](https://ayatsuri-2d.org/docs/export/)では.moc3・.cmo3の出力に対応すると説明されています。Cubism Editorでのプロジェクト互換性は要確認です。[ライセンス](https://github.com/Ayatsuri2D/ayatsuri_2d/blob/v0.6.6/LICENSING.md)：エディターはGPL-3.0、ランタイム・形式・読み込み用クレートはMIT、C ABIはApache-2.0。第三者のイラストには別の権利が適用されます。**サイト・リポジトリ：英語。**
 - [Krita](https://krita.org/ja/features/) — 2Dモデル制作向けにパーツを分けたレイヤー付き原画を作成し、PSDファイルを書き出すための描画ツール。[PSD形式の制限](https://docs.krita.org/en/general_concepts/file_formats/file_psd.html)を確認し、使用するモデリングツールで読み込みをテストしてください。KritaはLive2Dの[読み込み確認済み描画アプリ](https://docs.live2d.com/en/cubism-editor-manual/precautions-for-psd-data/)には含まれていません。**サイト：英語・日本語。リンク先の互換性資料：英語。**
 - [Blender](https://github.com/blender/blender) — 独自アバターのモデリング、リギング、アニメーションに使える、無料・オープンソースの3D制作ソフトウェア。VRMの読み込み・書き出しには、別項目のVRM Add-on for Blenderを使い、Blenderのバージョンに合った導入手順を確認してください。Blender全体はGNU GPL v3で、個別ファイルには互換性のある別ライセンスが適用される場合があります。**公式リポジトリ：英語。**
 - [VRM Add-on for Blender](https://github.com/saturday06/VRM-Addon-for-Blender) — BlenderでVRMアバターを読み込み・編集・書き出しし、HumanoidやMToonの設定を行えるアドオン。使用するBlenderのバージョンに合った導入手順を参照してください。**リポジトリ：英語・日本語。**
@@ -39,6 +39,9 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 - [Unity Asset Exporter](https://extractunitypackage.com/unitypackage-to-vrm) — Unityをインストールせず、.unitypackage内の人型アバターをVRM 1.0に変換する独立したブラウザツール。作者の説明ではパッケージを端末内で処理し、単一ファイルのダウンロードは無料です。無料の一括ZIP書き出しには回数制限があり、有料Proで解除できます。出力はMToonではなくPBRマテリアルを使用し、VRChatの物理設定は変換されません。モデルの変換・利用許諾を確認し、使用先のアプリで結果をテストしてください。**サイト・ガイド：英語。**
 
 - [Riggle](https://riggle3d.com/ja/) — 人型の.glb・.fbx・.vrmモデル（リグの有無は問わない）やPNG/JPGのキャラクター画像から、リップシンク・まばたき・表情を備えたVRM 1.0アバターを作るブラウザサービス。ダウンロード前に表情のプレビューを確認できます。無料プランでは、既存の3Dモデルから変換したVRMを月1体ダウンロードできます。[画像からの3Dモデル生成](https://riggle3d.com/en/guides/ai-image-to-vrm-avatar/)には有料トークンが必要で、VRMのダウンロードにも別途トークンを消費します。有料のREST APIもあります。出力はVRM 1.0のみのため、使用するトラッキングアプリが対応しているか確認してください（VSeeFaceはVRM 0.xを読み込みます）。変換前にアップロードと改変の許諾を確認してください。Riggleでは[アップロードされたモデルや画像を保存します](https://app.riggle3d.com/legal/privacy/)。**サイト・ガイド：英語・日本語・韓国語。**
+- [Tanglement Free Hair Cards](https://tanglement.ai/free-hair-cards/) — ヘアカード用の2048pxアトラス（PNGマップ6枚）と、肩までのウェーブヘアの.blendファイルを無料でダウンロードできます。ゲームやアバターなどの商用制作にも利用できますが、素材やヘアスタイル単体での再配布・販売は不可。同じページに有料アドオンがあります。**サイト：英語。**
+
+- [Doodraw PNGtuber Maker](https://doodraw.com/pngtuber-maker/) — シンプルなPNGTuberアバターを作れる無料のブラウザツール。待機（口閉じ）・発話（口開き）・まばたき（任意）の各状態を、手描き・テキスト入力・PNG/JPG/WebP画像の読み込みで用意すると、線が手描き風に揺れるループアニメーションになります。ボタン長押しまたはマイク入力で口の動きをプレビューでき、veadotube mini向けの透過APNG・GIF、PNGTuber Plus向けのスプライトシートとしてダウンロードできます。アカウント登録は不要で透かしも入らず、画像は端末から送信されません。お絵描きアプリDoodrawの開発チームによるツールで、アプリ本体は有料機能のある別製品です。**サイト：英語。**
 
 ## トラッキングと配信
 
@@ -50,7 +53,8 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 - [VIDX3D](https://booth.pm/ja/items/9190545) — Virtual Indexによる、VRM 0.x・1.0アバターに対応した無料のWebカメラトラッキングツール。WindowsまたはmacOSのChrome・EdgeでダウンロードしたHTMLファイルを開き、OBSのブラウザーソースに追加できます。表示を遅らせて、ボイスチェンジャーで遅延した音声にアバターの動きを合わせられます。商用利用は可能で、改変と再配布は禁止です。**配布ページ：英語・日本語。**
 - [Warudo](https://www.warudo.app/) — アバター、背景、小物、インタラクションを組み合わせて3D VTuberの配信シーンを構築するアプリ。初期設定と対応トラッキング方式は[公式ハンドブック](https://docs.warudo.app/jp/docs)を参照してください。**ハンドブック：英語・日本語。**
 - [veadotube mini](https://veado.tube/) — マイク入力に反応する画像でPNGTuberアバターを作り、まばたきや表情の切り替えを設定できるアプリ。[公式の使い方ガイド](https://veado.tube/docs/usage/mini/)と[OBSへの取り込みガイド](https://veado.tube/docs/usage/obs/)も参照してください。**サイト・ドキュメント：英語。**
-- [EmoteMaker PNGTuber Maker](https://emotemaker.app/pngtuber-maker/) — 2〜4枚の透過PNG（待機・発話・まばたき）をブラウザ上で読み込み、画像をサーバーへアップロードせずローカルでマイク反応のバウンスをテストできるPNGTuber準備ツール。veadotube mini や Fugi.tech 向けに揃えた4状態PNGのZIPを無料で書き出せます（登録・透かし不要、同サイト内に任意の有料AIエモート生成機能あり）。**Webサイト: EN。**
+- [EmoteMaker PNGTuber Maker](https://emotemaker.app/pngtuber-maker/) — 2〜4枚の透過PNGの位置合わせ、マイク入力に反応するバウンスの確認、veadotube miniで手動設定するためのPNGと手順書の書き出しができる無料のブラウザツール。作者によると処理はローカルで行われ、まばたき画像がない場合は対応する画像が複製されます。**サイト：英語。**
+- [PNGTuber Software](https://pngtubersoftware.com/) — 1〜4状態のPNGやレイヤー分けした2.5Dアバターをマイク入力で動かすブラウザベースのスタジオ。[OBS Sync Rooms](https://pngtubersoftware.com/obs-pngtuber-setup)、対応デスクトップブラウザでの[透過WebM録画](https://pngtubersoftware.com/pngtuber-transparent-webm-export)に対応。ローカルスタジオはアカウント不要・無料で、マイク音声は端末内で処理されますが、Sync Roomに明示的にアップロードした画像や状態更新はサービス側を経由します。自作・持ち込み素材は個別の商用利用権が必要で、無料試用のAI生成素材は[利用規約](https://pngtubersoftware.com/terms)上、非商用の個人利用に限られます。**サイト・ガイド：英語。**
 - [nizima LIVE](https://nizimalive.com/) — Webカメラや連携するiPhone用トラッカーでLive2Dモデルを動かす、Live2D社のトラッキングアプリ。パラメータ調整やコラボ機能も備えています。マーケットプレイスのnizimaとは別のサービスです。**サイト：英語・日本語。**
 - [Cursor for Live2D](https://store.steampowered.com/app/4956950/Cursor_for_Live2D/?l=japanese) — Bluebearry Studioによる64ビット版Windows 10/11向けの有料アプリ。マウスに追従するLive2Dモデルをお絵描き配信や解説動画に使えます。バックグラウンドモードでは作業画面にモデルを表示せず、OBSのウィンドウキャプチャで透過して取り込めます。[公式マニュアル](https://bluebearrywork.github.io/Cursor-for-Live2D-Manual/?lang=ja)には編集可能な`.cmo3`、`.can3`、PSDのサンプルが付属します。配信前にモデルと取り込み設定を確認してください。**製品ページ：英語・日本語。マニュアル：英語・日本語・中国語。**
 - [OBS Studio](https://obsproject.com/) — アバターアプリの映像とゲーム画面、音声、オーバーレイを組み合わせ、ライブ配信や録画を行うソフトウェア。[VTube Studioのガイド](https://github.com/DenchiSoft/VTubeStudio/wiki/Recording-Streaming-with-OBS)など、使用するアバターアプリの取り込み手順を参照してください。**サイト：英語・日本語ほか。リンク先ガイド：英語。**
@@ -88,6 +92,8 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 
 - [Wheel of Item](https://wheelofitem.com/ja/vtube-studio-wheel.html) — OBSのブラウザソースにルーレットを表示し、VTube Studioと連携して、止まった結果ごとに表情・ポーズ・小物などのホットキーを発動できます。基本のウェブルーレットは無料で、結果別のVTube Studioホットキー連携にはProが必要です。**設定ガイド：英語・日本語。**
 - [Vモーションメーカー](https://booth.pm/ja/items/9294262) — Windows の Chrome／Edge でローカル動作する有料のモーション編集ツール。プリセット調整やタイムライン編集ができ、Live2D モデルで使えるパラメータを確認して、VTube Studio のホットキー用に `.motion3.json` を書き出せます。販売元は自分のモデルでの収益化配信・動画への利用を認めていますが、書き出したモーション単体の配布は禁止しています。**商品ページ・同梱ガイド：英語・日本語。**
+- [GifSizer](https://gifsizer.com/twitch-emote-resizer) — エモート・バッジ・バナーのサイズ変更や圧縮ができる無料ブラウザツール。Twitch用は112・56・28pxのGIFを書き出し、60フレームを超えると警告します。YouTubeのメンバーシップバッジは静止画PNGで書き出せます。**サイト：英語。**
+- [Stream Week Atlas](https://etorchard-csv.activecherry16.chatgpt.site/stream-week/) — 視聴者の都市に合わせた現地の日付・開始時刻で週間配信予定表を作成できます。無料ブラウザ版では、週14枠までを複数ページに分け、1都市ずつ透かしなしの1080×1350縦長PNGを書き出せます。完成した予定表は収益化したチャンネルにも使用可能ですが、使用する画像・文章の権利を確認してください。配信タイトルは自動翻訳されません。**画面：英語・日本語・繁体字中国語。**
 
 ## 学習リソース
 
@@ -144,6 +150,8 @@ VTuber活動に役立つツール、チュートリアル、検索サービス�
 
 - [godot-vrm](https://github.com/V-Sekai/godot-vrm) — VRM 0.0・1.0アバターの読み込み、VRM 1.0の書き出し、MToon描画に対応する、独自アバターアプリ開発向けのV-Sekai製Godotアドオン。[Asset Library版](https://godotengine.org/asset-library/asset/2031)はGodot 4.1以降向けです。コードはMITライセンスですが、サンプルモデルには別のライセンスが適用されます。記載された機能上の制限を確認してください。VRM Animation（.vrma）は未実装です。**リポジトリ：英語・日本語。一部未翻訳。**
 - [uOSC](https://github.com/hecomi/uOSC) — hecomiによる、MITライセンスのUnity向けOSCクライアント・サーバーライブラリ。[VMC Protocol公式サンプル](https://protocol.vmc.info/Sample)では、uOSCを使ってVRMのボーンや表情データを送受信しています。単体のトラッキングアプリやVMCの完全な実装ではなく、通信ライブラリです。サンプルが指定するUnity・UniVRMの依存関係を確認してください。**リポジトリ：英語。リンク先サンプル：英語・日本語。**
+- [Digital Human Live Games](https://github.com/sikongrufeng/digital-human-live-games) — JSON Lines 形式で受け取った中国語のチャットコマンドを OBS のテキストソースに表示するテキストカードに変換する Python 3.10 以上向けのツール。オフライン再生例を同梱。配信中のコメントの取得には別途アダプターが必要です。**ドキュメント：英語 / 中国語。**
+- [emote-specs](https://github.com/ImageBranch/emote-specs) — エモートやバッジの寸法・容量などの入力値を確認し、アニメーションGIFを容量上限に合わせるためのMITライセンスのJavaScriptツール。仕様表では公開情報と実測値を区別しています。**リポジトリ：英語。関係の開示：無料のエモートリサイズツールを運営するImageBranchが管理しています。**
 
 ## 掲載方針と追加・修正の提案
 
